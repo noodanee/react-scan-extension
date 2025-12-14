@@ -1,0 +1,25 @@
+{
+  "name": "react-scan-extension",
+  "version": "0.0.1",
+  "description": "MV3 extension (Vite + TS) for React Scan",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "pnpm run build:background && pnpm run build:content && pnpm run build:hook && pnpm run build:inject",
+    "build:background": "TARGET=background vite build",
+    "build:content": "TARGET=content vite build",
+    "build:hook": "TARGET=hook vite build",
+    "build:inject": "TARGET=inject vite build",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "bippy": "0.5.26",
+    "react-scan": "0.4.3"
+  },
+  "devDependencies": {
+    "@types/chrome": "^0.1.32",
+    "@types/node": "^25.0.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.7"
+  }
+}
